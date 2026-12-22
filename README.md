@@ -1,39 +1,125 @@
-## 👋 Hi, I’m Jefi Ryan
-- 👀 I’m interested in Machine learning, Deep learning and App development.
-- 📫 You can get in touch at - jefiryan282003@gmail.com
+# 👋 Hi, I'm Jefi Ryan
 
-<!---
-Jefi-Ryan/Jefi-Ryan is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-### Skills
-<span>
-<img src="https://user-images.githubusercontent.com/114754832/193405516-57202e3a-b319-4c1a-b534-32e5ae42e1bd.svg" width="55"/>
-<img src="https://user-images.githubusercontent.com/114754832/193405975-a7431e6a-8ccc-4d35-9ccc-ca8379d171b2.png" width="60"/>
-<img src="https://user-images.githubusercontent.com/114754832/193405586-e4e8a1b8-2c3f-4087-985b-e5f2e6848bce.png" width="50"/>
-<img src="https://user-images.githubusercontent.com/114754832/193405987-32d59f8a-0360-41e5-b33a-439ed133c9d4.png" width="70"/>
-<img src="https://back.ksyste.ms/images/stack/kotlin.png" width="45"/>
-<img src="https://learningfuze.com/images/part-time-program/module-1/js-shield.png" width="45"/>
-<img src="https://user-images.githubusercontent.com/114754832/193405507-53826e52-2a71-41fe-8b42-b2575748eecb.svg" width="50"/>
-<img src="https://user-images.githubusercontent.com/114754832/193405510-ef79953d-a3f8-43e2-a76d-60e88dc116af.svg" width="50"/>
-<img src="https://user-images.githubusercontent.com/114754832/193406171-6f5abc86-2057-405e-8043-ea6e8e9eae7e.png" width="40"/>
-<img src="https://user-images.githubusercontent.com/114754832/193406192-5ccba591-7570-4684-b8cf-f0320774f5f5.svg" width="60"/>
-<img src="https://user-images.githubusercontent.com/114754832/193406230-7c435d99-28ab-475b-9b98-544b50a99083.png" width="60"/>
-<img src="https://cdn.icon-icons.com/icons2/2699/PNG/512/firebase_logo_icon_171157.png" width="60"/>
-<img src="https://tabris.com/wp-content/uploads/2021/06/jetpack-compose-icon_RGB-845x684.png" width="70"/>
-<img src="https://th.bing.com/th/id/R.09ba0105b3bc11dac5b7c09443812189?rik=7UmhMl5FciECwQ&riu=http%3a%2f%2famueller.github.io%2fsklearn_014_015_pydata%2fsklearn-logo.png&ehk=%2fdoHlCDrKDgQK%2bMOem6eU3lvCRQHqQrt9J%2f3veiO1Pw%3d&risl=&pid=ImgRaw&r=0" width="70"/>
-<img src="https://images.news18.com/optimize/Nrkxz3ZruImdg3N_WzZqHT53ICQ=/534x300/images.news18.com/ibnlive/uploads/534x300/jpg/2019/08/Android_logo.jpg" width="70"/>
-<img src="https://miro.medium.com/max/1620/1*b3P4rdrVHMIHbhQXnwRVew.jpeg" width="100" height="60"/>
-<img src="https://www.stemplus.net/wp-content/uploads/2020/07/238-2389846_grided-clipart-array-numpy-in-python.png" width="60"/>
-<img src="https://nutanxt.com/wp-content/uploads/2021/01/logo-seaborn.png" width="60"/>
-<img src="https://i1.wp.com/albertfattal.com/wp-content/uploads/2018/03/Tensorflow_logo.svg.png?resize=1200%2C1283&ssl=1" width="55"/>
-<img src="https://www.probytes.net/wp-content/uploads/2018/10/keras-logo-small-wb-1-300x300.png" width="55"/>
-<img src="https://www.ictdemy.com/images/5728/nodejs_logo.png" width="55"/>
-<img src="https://cdn.icon-icons.com/icons2/2415/PNG/512/angularjs_original_logo_icon_146649.png" width="55"/>
-<img src="https://pluspng.com/img-png/logo-jquery-png--500.png" width="55"/>
-<img src="https://pluspng.com/img-png/logo-mongodb-png-mongo-db-badge-sticker-600.png" width="60"/>
-<img src="https://asycuda.org/wp-content/uploads/logo-oracle-256.png" width="55"/>
-<img src="https://repository-images.githubusercontent.com/329609724/5d573e00-56b5-11eb-9b13-6dfc1a1802b1" height="60" width="60"/>
+### AI/ML Engineer | Software Developer
 
-</span>
+I'm passionate about building intelligent systems, exploring emerging AI technologies, and developing practical software solutions.
 
+My interests include Generative AI, Large Language Models, Machine Learning, Deep Learning, Agentic AI, and Software Development.
+
+- 🔭 Currently exploring LLM Engineering, RAG, and AI Agents.
+- 🌱 Learning and building with LangChain, LangGraph, and modern AI frameworks.
+- 💻 Interested in AI/ML, backend engineering, and application development.
+- 📫 Reach me at **jefiryan282003@gmail.com**
+
+---
+
+## 🛠️ Technologies & Tools
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+
+### AI / Machine Learning
+
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/Unsloth-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+
+### Generative AI & LLM Engineering
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG-4169E1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SFT-00897B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RLHF-7B42BC?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RLEF-9C27B0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI_Agents-00897B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Tool_Calling-546E7A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM_Fine_Tuning-FF6F00?style=for-the-badge"/>
+
+### Web & Backend Development
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+
+### Mobile Development
+
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white"/>
+<img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+
+### Databases & Cloud
+
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
+
+### Tools & DevOps
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jefi-Ryan&show_icons=true&theme=transparent&hide_border=true&rank_icon=github"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jefi-Ryan&layout=compact&theme=transparent&hide_border=true"/>
+
+<img src="https://streak-stats.demolab.com?user=Jefi-Ryan&theme=transparent&hide_border=true"/>
+
+</div>
+
+---
+
+## 📫 Connect With Me
+
+<div align="center">
+
+<a href="mailto:jefiryan282003@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/Jefi-Ryan">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+<div align="center">
+
+**Always curious, always learning, always building.**
+
+</div>
