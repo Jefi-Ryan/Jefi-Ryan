@@ -48,20 +48,6 @@ My technical interests span Generative AI, LLM Engineering, Machine Learning, De
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jefi-Ryan&show_icons=true&theme=transparent&hide_border=true&rank_icon=github"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jefi-Ryan&layout=compact&theme=transparent&hide_border=true"/>
-
-<img src="https://streak-stats.demolab.com?user=Jefi-Ryan&theme=transparent&hide_border=true"/>
-
-</div>
-
----
-
 ## 📫 Connect With Me
 
 **Email:** [jefiryan@gmail.com](mailto:jefiryan@gmail.com)
