@@ -11,7 +11,7 @@ My technical interests span Generative AI, LLM Engineering, Machine Learning, De
 - 🧠 Experienced in LLM training, SFT, RLHF, RLEF, and AI agent evaluation.
 - ⚙️ Working with LangChain, LangGraph, RAG, and modern AI frameworks.
 - 💻 Focused on intelligent applications, backend systems, and software engineering.
-- 📫 Email: [**jefiryan282003@gmail.com**](mailto:jefiryan282003@gmail.com)
+- 📫 Email: [**jefiryan282003@gmail.com**](mailto:jefiryan@gmail.com)
 - 🌐 GitHub: [**Jefi-Ryan**](https://github.com/Jefi-Ryan)
 
 ---
@@ -64,6 +64,6 @@ My technical interests span Generative AI, LLM Engineering, Machine Learning, De
 
 ## 📫 Connect With Me
 
-**Email:** [jefiryan282003@gmail.com](mailto:jefiryan282003@gmail.com)
+**Email:** [jefiryan282003@gmail.com](mailto:jefiryan@gmail.com)
 
 **GitHub:** [github.com/Jefi-Ryan](https://github.com/Jefi-Ryan)
